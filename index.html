@@ -1,0 +1,651 @@
+<!doctype html>
+<html lang="hi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tinee Makeover Salon & Academy | Chhattisgarh</title>
+<meta name="description" content="Tinee Makeover Salon & Academy - Bridal makeup, party makeup, hair, skin, nails aur professional makeup courses. Chhattisgarh. Appointment WhatsApp par book karein.">
+<meta name="theme-color" content="#2a1418">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%232a1418'/%3E%3Ctext x='32' y='42' font-family='Georgia,serif' font-size='28' fill='%23e8c3a0' text-anchor='middle'%3ETM%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Outfit:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+<style>
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  :root{
+    --ink:#2a1418; --ink2:#1a0d10; --plum:#4a2430;
+    --paper:#fbf6f3; --paper2:#f3ece8; --blush:#f1e3da;
+    --gold:#d8b08a; --gold2:#e8cdb5; --rose:#c07a7a;
+    --text:#2c1f1d; --muted:#6f5f5b; --line:rgba(42,20,24,.12);
+    --head:'Cormorant Garamond',Georgia,serif;
+    --body:'Outfit',system-ui,-apple-system,sans-serif;
+    --shadow:0 18px 50px rgba(42,20,24,.12);
+  }
+  body{font-family:var(--body);background:var(--paper);color:var(--text);line-height:1.65;overflow-x:hidden;padding-bottom:86px;-webkit-font-smoothing:antialiased}
+  ::selection{background:var(--gold);color:var(--ink)}
+  img{max-width:100%;display:block}
+  a{color:inherit}
+  h1,h2,h3{font-family:var(--head);font-weight:600;line-height:1.02;letter-spacing:-.01em}
+  .wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+
+  .progress{position:fixed;top:0;left:0;right:0;height:3px;z-index:120;background:linear-gradient(90deg,var(--gold),#f0d8c8,var(--rose));transform:scaleX(0);transform-origin:0 50%}
+
+  /* topbar */
+  .topbar{position:fixed;top:0;left:0;right:0;z-index:100;display:flex;align-items:center;justify-content:space-between;padding:14px 18px;transition:background .35s,box-shadow .35s,padding .35s}
+  .topbar.solid{background:rgba(42,20,24,.95);backdrop-filter:blur(14px);box-shadow:0 10px 30px rgba(0,0,0,.22);padding:10px 18px}
+  .brand{display:flex;align-items:center;gap:12px;text-decoration:none;color:#fff}
+  .mono{width:42px;height:42px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(216,176,138,.7);background:rgba(216,176,138,.1);color:var(--gold);font-family:var(--head);font-size:18px}
+  .bname{font-family:var(--head);font-size:20px;line-height:1;letter-spacing:.02em}
+  .bname small{display:block;font-family:var(--body);font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-top:4px;font-weight:600}
+  .nav-cta{text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--ink);background:linear-gradient(135deg,var(--gold),#eed6c2);padding:11px 18px;border-radius:999px;white-space:nowrap;box-shadow:0 10px 24px rgba(0,0,0,.2);transition:transform .25s}
+  .nav-cta:hover{transform:translateY(-2px)}
+
+  /* hero */
+  .hero{position:relative;min-height:96vh;min-height:96svh;display:flex;align-items:flex-end;padding:120px 0 72px;color:#fff;overflow:hidden;isolation:isolate}
+  .hero-media{position:absolute;inset:0;z-index:-3;background:var(--ink)}
+  .hero-media img{width:100%;height:100%;object-fit:cover;object-position:center 28%;animation:ken 20s ease-in-out infinite alternate;filter:saturate(.88) brightness(.82)}
+  @keyframes ken{from{transform:scale(1)}to{transform:scale(1.07) translate(-1%,-1%)}}
+  .hero-shade{position:absolute;inset:0;z-index:-2;background:
+    linear-gradient(180deg,rgba(42,20,24,.45) 0%,rgba(42,20,24,.18) 28%,rgba(42,20,24,.55) 58%,rgba(26,13,16,.96) 100%),
+    radial-gradient(ellipse 70% 60% at 80% 20%, rgba(216,176,138,.28), transparent 60%)}
+  .glow{position:absolute;border-radius:50%;filter:blur(70px);z-index:-1;pointer-events:none}
+  .g1{width:340px;height:340px;background:rgba(216,176,138,.22);top:-60px;right:-60px;animation:floaty 9s ease-in-out infinite}
+  .g2{width:260px;height:260px;background:rgba(192,122,122,.2);bottom:80px;left:-80px;animation:floaty 11s ease-in-out infinite reverse}
+  @keyframes floaty{0%,100%{transform:translateY(0)}50%{transform:translateY(-18px)}}
+  .hero-inner{width:100%;max-width:1120px;margin:0 auto;padding:0 22px;position:relative}
+  .kicker{display:flex;align-items:center;gap:14px;font-size:11px;font-weight:700;letter-spacing:.3em;text-transform:uppercase;color:var(--gold);margin-bottom:20px}
+  .kicker::before{content:"";width:42px;height:1px;background:var(--gold)}
+  .hero h1{font-size:clamp(52px,13vw,96px);line-height:.92;max-width:760px;text-shadow:0 8px 40px rgba(0,0,0,.28)}
+  .hero h1 em{font-style:italic;color:#f0d9c8;font-weight:500}
+  .hindi{font-family:'Tiro Devanagari Hindi',serif;font-size:clamp(17px,4.5vw,23px);color:rgba(255,255,255,.9);margin-top:18px;max-width:560px}
+  .lead{max-width:540px;margin-top:14px;color:rgba(255,255,255,.76);font-size:15px;line-height:1.8}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+  .btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:700;font-size:14px;text-decoration:none;transition:transform .25s,box-shadow .25s;letter-spacing:.02em;border:0;cursor:pointer}
+  .btn:hover{transform:translateY(-3px)}
+  .btn-gold{background:linear-gradient(135deg,var(--gold),#f0dcc8);color:var(--ink);box-shadow:0 16px 36px rgba(216,176,138,.28)}
+  .btn-gold::after{content:"";position:absolute;top:0;left:-90%;width:45%;height:100%;transform:skewX(-20deg);background:linear-gradient(90deg,transparent,rgba(255,255,255,.55),transparent);animation:shine 3.6s infinite}
+  @keyframes shine{0%{left:-90%}45%{left:140%}100%{left:140%}}
+  .btn-ghost{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.32);color:#fff;backdrop-filter:blur(8px)}
+  .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:26px}
+  .chip{font-size:12px;font-weight:500;color:rgba(255,255,255,.9);padding:9px 15px;border-radius:999px;border:1px solid rgba(216,176,138,.35);background:rgba(255,255,255,.06);backdrop-filter:blur(8px)}
+  .scroll-hint{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:26px;height:44px;border:1px solid rgba(255,255,255,.35);border-radius:999px;display:grid;place-items:start center;padding-top:8px;text-decoration:none}
+  .scroll-hint span{width:3px;height:9px;border-radius:2px;background:var(--gold);animation:drop 1.8s ease-in-out infinite}
+  @keyframes drop{0%{transform:translateY(0);opacity:0}30%{opacity:1}100%{transform:translateY(16px);opacity:0}}
+
+  /* ticker */
+  .ticker{background:linear-gradient(90deg,#e8cdb5,#f3e2d4,#e8cdb5);color:var(--ink);overflow:hidden;white-space:nowrap;padding:12px 0;font-weight:700;font-size:12px;letter-spacing:.18em;text-transform:uppercase}
+  .ticker-track{display:inline-block;animation:tick 32s linear infinite}
+  @keyframes tick{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+
+  /* stats */
+  .stats-band{margin-top:-48px;position:relative;z-index:5}
+  .stats{display:grid;grid-template-columns:repeat(2,1fr);gap:2px;background:var(--ink);border-radius:24px;overflow:hidden;box-shadow:var(--shadow);border:1px solid rgba(216,176,138,.2)}
+  .stat{padding:22px 16px;text-align:center;background:rgba(255,255,255,.02)}
+  .snum{font-family:var(--head);font-size:clamp(30px,7vw,44px);color:var(--gold);line-height:1}
+  .snum b{font-size:.55em;font-family:var(--body);font-weight:700;vertical-align:2px}
+  .slabel{font-size:10px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-top:8px;line-height:1.5}
+
+  /* sections */
+  section{padding:64px 0}
+  .eyebrow{font-size:11px;font-weight:700;letter-spacing:.26em;text-transform:uppercase;color:#9a5a5a;margin-bottom:14px;display:flex;align-items:center;gap:12px}
+  .eyebrow::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,rgba(154,90,90,.35),transparent);max-width:160px}
+  h2{font-size:clamp(36px,9vw,58px);margin-bottom:14px;color:var(--ink)}
+  .sec-lead{max-width:620px;color:var(--muted);font-size:16px;line-height:1.85;margin-bottom:28px}
+
+  /* about */
+  .about{background:var(--paper)}
+  .about-grid{display:grid;gap:28px;align-items:center}
+  .about-img{border-radius:180px 180px 24px 24px;overflow:hidden;aspect-ratio:4/5;box-shadow:var(--shadow);position:relative}
+  .about-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s ease}
+  .about-img:hover img{transform:scale(1.03)}
+  .about-badge{position:absolute;right:16px;bottom:16px;background:rgba(251,246,243,.94);backdrop-filter:blur(8px);padding:14px 18px;border-radius:16px;box-shadow:0 10px 30px rgba(0,0,0,.12)}
+  .about-badge .big{font-family:var(--head);font-size:28px;color:var(--ink);line-height:1}
+  .about-badge span{display:block;font-size:10px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin-top:4px}
+  .sig{font-family:var(--head);font-size:32px;font-style:italic;color:#9a5a5a;margin-top:18px}
+  .ticks{list-style:none;margin-top:22px;display:grid;gap:12px}
+  .ticks li{display:flex;gap:12px;align-items:flex-start;font-size:15px;color:#4a3f3c}
+  .ticks li::before{content:"✦";color:var(--gold);font-size:12px;margin-top:4px;flex:0 0 auto}
+
+  /* services */
+  .services{background:var(--blush);position:relative;overflow:hidden}
+  .services::before{content:"";position:absolute;top:-120px;right:-120px;width:320px;height:320px;border-radius:50%;border:1px solid rgba(154,90,90,.12)}
+  .svc-grid{display:grid;gap:16px}
+  .svc{background:#fff;border:1px solid var(--line);padding:28px 24px;border-radius:8px;transition:transform .35s,box-shadow .35s;position:relative;overflow:hidden}
+  .svc:hover{transform:translateY(-6px);box-shadow:0 20px 40px rgba(42,20,24,.08)}
+  .svc-icon{font-size:28px;margin-bottom:14px;display:block}
+  .svc h3{font-size:28px;margin-bottom:8px;color:var(--ink)}
+  .svc p{font-size:14px;color:var(--muted);line-height:1.75}
+  .svc .tag{display:inline-block;margin-top:14px;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#9a5a5a;border-bottom:1px solid rgba(154,90,90,.3);padding-bottom:3px}
+
+  /* bridal feature */
+  .feature{background:var(--ink);color:#fff;padding:0;overflow:hidden}
+  .feature-grid{display:grid}
+  .feature-media{min-height:58vh;position:relative}
+  .feature-media img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;filter:saturate(.8) brightness(.88)}
+  .feature-copy{padding:52px 24px;display:flex;flex-direction:column;justify-content:center;max-width:640px}
+  .feature .eyebrow{color:var(--gold)}
+  .feature .eyebrow::after{background:linear-gradient(90deg,rgba(216,176,138,.35),transparent)}
+  .feature h2{color:#fff}
+  .feature h2 em{color:var(--gold2);font-style:italic;font-weight:500}
+  .feature p{color:rgba(255,255,255,.76);font-size:16px;line-height:1.9;margin-top:10px}
+  .price-list{margin-top:28px;display:grid;gap:0;border-top:1px solid rgba(216,176,138,.2)}
+  .pl-row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgba(216,176,138,.2);font-size:15px}
+  .pl-row span:last-child{color:var(--gold2);font-weight:600;white-space:nowrap}
+  .pl-note{margin-top:14px;font-size:12px;color:rgba(255,255,255,.5);line-height:1.7}
+  /* gallery */
+  .gallery{background:var(--paper2)}
+  .gal-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .g-item{overflow:hidden;border-radius:6px;position:relative;background:#ddd}
+  .g-item img{width:100%;height:100%;object-fit:cover;aspect-ratio:3/4;transition:transform .9s ease,filter .5s ease;filter:saturate(.88)}
+  .g-item:hover img{transform:scale(1.04);filter:saturate(1)}
+  .g-item.wide{grid-column:span 2}
+  .g-item.wide img{aspect-ratio:4/5}
+  .g-cap{position:absolute;left:12px;bottom:12px;background:rgba(251,246,243,.92);padding:8px 14px;font-size:10px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--ink);border-radius:4px}
+
+  /* academy */
+  .academy{background:#fff}
+  .academy-grid{display:grid;gap:28px;align-items:start}
+  .academy-media{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .academy-media img{width:100%;height:100%;object-fit:cover;border-radius:6px;aspect-ratio:3/4;filter:saturate(.85)}
+  .academy-media img:first-child{margin-top:28px}
+  .course-list{display:grid;gap:14px;margin-top:22px}
+  .course{display:flex;gap:16px;padding:18px 0;border-bottom:1px solid var(--line)}
+  .course-num{font-family:var(--head);font-size:28px;color:var(--gold);line-height:1;min-width:34px}
+  .course h3{font-size:22px;color:var(--ink);margin-bottom:4px}
+  .course p{font-size:14px;color:var(--muted);line-height:1.7}
+  .academy-cta{margin-top:28px;padding:24px;background:var(--blush);border-radius:10px;border:1px solid var(--line)}
+  .academy-cta p{font-size:15px;color:var(--text);line-height:1.8;margin-bottom:14px}
+
+  /* why */
+  .why{background:var(--paper);padding-top:10px}
+  .why-grid{display:grid;gap:16px}
+  .why-card{padding:26px 22px;border:1px solid var(--line);border-radius:10px;background:#fff}
+  .why-card .wicon{font-size:24px;margin-bottom:12px;display:block}
+  .why-card h3{font-size:24px;color:var(--ink);margin-bottom:6px}
+  .why-card p{font-size:14px;color:var(--muted);line-height:1.75}
+
+  /* testimonials */
+  .reviews{background:var(--ink2);color:#fff;overflow:hidden;position:relative}
+  .reviews .eyebrow{color:var(--gold)}
+  .reviews .eyebrow::after{background:linear-gradient(90deg,rgba(216,176,138,.35),transparent)}
+  .reviews h2{color:#fff}
+  .rev-grid{display:grid;gap:16px;margin-top:10px}
+  .rev{padding:28px 24px;border:1px solid rgba(216,176,138,.18);border-radius:12px;background:rgba(255,255,255,.03)}
+  .stars{color:var(--gold);letter-spacing:4px;font-size:14px;margin-bottom:14px}
+  .rev p{font-size:15px;line-height:1.85;color:rgba(255,255,255,.82);font-style:italic}
+  .rev .who{margin-top:16px;font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--gold);font-style:normal}
+
+  /* booking */
+  .booking{background:linear-gradient(180deg,var(--blush),var(--paper))}
+  .book-card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:30px 24px;box-shadow:var(--shadow);max-width:760px}
+  .form-grid{display:grid;gap:14px;margin-top:20px}
+  .field label{display:block;font-size:11px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-bottom:8px}
+  .field input,.field select,.field textarea{width:100%;padding:14px 16px;border:1px solid #ddd5d0;border-radius:10px;font:inherit;font-size:15px;background:#fff;color:var(--text);outline:none;transition:border-color .25s,box-shadow .25s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold);box-shadow:0 0 0 4px rgba(216,176,138,.12)}
+  .field textarea{min-height:90px;resize:vertical}
+  .form-note{font-size:12px;color:var(--muted);margin-top:12px;line-height:1.7}
+
+  /* contact */
+  .contact{background:var(--paper);padding-top:20px}
+  .contact-grid{display:grid;gap:16px}
+  .c-card{padding:26px 22px;background:#fff;border:1px solid var(--line);border-radius:14px}
+  .c-card .label{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:#9a5a5a;margin-bottom:10px}
+  .c-card h3{font-size:26px;color:var(--ink);margin-bottom:8px}
+  .c-card p,.c-card a{font-size:15px;color:var(--muted);line-height:1.8;text-decoration:none}
+  .c-card a.wa-link{display:inline-flex;align-items:center;gap:8px;margin-top:10px;color:#1a6b44;font-weight:700}
+  .map-wrap{border-radius:16px;overflow:hidden;border:1px solid var(--line);min-height:300px;background:#e9e2dd}
+  .map-wrap iframe{width:100%;height:100%;min-height:300px;border:0;display:block}
+
+  /* footer */
+  footer{background:var(--ink2);color:#fff;padding:44px 20px 30px;text-align:center}
+  .f-brand{font-family:var(--head);font-size:42px;color:var(--gold);margin-bottom:6px}
+  .f-tag{font-size:12px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:20px}
+  .f-links{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 20px;margin:20px 0}
+  .f-links a{color:rgba(255,255,255,.72);text-decoration:none;font-size:13px}
+  .f-copy{font-size:12px;color:rgba(255,255,255,.38);line-height:1.8;margin-top:22px;max-width:680px;margin-left:auto;margin-right:auto}
+
+  /* sticky mobile cta */
+  .sticky{position:fixed;bottom:0;left:0;right:0;z-index:110;display:flex;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:rgba(251,246,243,.96);backdrop-filter:blur(14px);border-top:1px solid rgba(42,20,24,.08);box-shadow:0 -10px 30px rgba(0,0,0,.06)}
+  .sticky a{flex:1;display:flex;align-items:center;justify-content:center;gap:8px;padding:14px 10px;border-radius:999px;text-decoration:none;font-weight:700;font-size:14px}
+  .s-call{background:#fff;color:var(--ink);border:1px solid rgba(42,20,24,.15)}
+  .s-wa{background:#1f8f5f;color:#fff}
+
+  /* reveal */
+  .reveal{opacity:0;transform:translateY(28px);transition:opacity .8s ease,transform .8s ease}
+  .reveal.show{opacity:1;transform:translateY(0)}
+  .d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}
+
+  @media (min-width:760px){
+    body{padding-bottom:0}
+    .sticky{display:none}
+    .stats{grid-template-columns:repeat(4,1fr)}
+    .about-grid{grid-template-columns:1fr 1.05fr;gap:48px}
+    .svc-grid{grid-template-columns:repeat(3,1fr)}
+    .feature-grid{grid-template-columns:1fr 1fr;min-height:640px}
+    .feature-copy{padding:72px 8% 72px 8%}
+    .gal-grid{grid-template-columns:repeat(4,1fr);gap:14px}
+    .g-item.wide{grid-column:span 2}
+    .g-item.wide img{aspect-ratio:4/5}
+    .academy-grid{grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+    .why-grid{grid-template-columns:repeat(4,1fr)}
+    .rev-grid{grid-template-columns:repeat(3,1fr)}
+    .form-grid{grid-template-columns:1fr 1fr}
+    .field.full{grid-column:span 2}
+    .contact-grid{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:420px){
+    .hero h1{font-size:52px}
+    .nav-cta{padding:10px 14px;font-size:11px}
+  }
+  @media (prefers-reduced-motion:reduce){
+    *,*::before,*::after{animation:none !important;transition:none !important;scroll-behavior:auto !important}
+    .reveal{opacity:1;transform:none}
+  }
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div>
+
+<header class="topbar" id="topbar">
+  <a class="brand" href="#home" aria-label="Tinee Makeover home">
+    <span class="mono">TM</span>
+    <div class="bname">Tinee Makeover<small>Salon &amp; Academy</small></div>
+  </a>
+  <a class="nav-cta" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20appointment%20book%20karna%20hai." target="_blank" rel="noopener">Book Now</a>
+</header>
+
+<section class="hero" id="home">
+  <div class="hero-media">
+    <img src="./photos/hero.jpg" alt="Tinee Makeover bridal makeup look" fetchpriority="high" decoding="async">
+  </div>
+  <div class="hero-shade"></div>
+  <div class="glow g1"></div>
+  <div class="glow g2"></div>
+  <div class="hero-inner">
+    <p class="kicker reveal">Bridal Beauty • Chhattisgarh</p>
+    <h1 class="reveal d1">Your Glow,<br><em>Our Art.</em></h1>
+    <p class="hindi reveal d2">हर दुल्हन का अपना नूर — हम उसे निखारते हैं।</p>
+    <p class="lead reveal d2">Tinee Makeover Salon &amp; Academy — bridal makeup, party glam, hair, skin aur professional makeup courses. Aapki khoobsurti, hamari zimmedari.</p>
+    <div class="cta-row reveal d3">
+      <a class="btn btn-gold" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20bridal%20makeup%20ke%20liye%20appointment%20book%20karni%20hai." target="_blank" rel="noopener">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.63 7.12L4 20l.9-4.25A8 8 0 1 1 20 12Z" stroke="currentColor" stroke-width="1.6"/><path d="M8.5 9.5c.5 1.5 2 3 3.5 3.8.4.2.8.1 1.1-.2l.7-.7c.2-.2.5-.2.8-.1l1.5.7c.3.1.4.4.3.7-.3 1-1.3 1.7-2.4 1.6-2.7-.2-5.8-3.3-6-6-.1-1.1.6-2.1 1.6-2.4.3-.1.6 0 .7.3l.7 1.5c.1.3.1.6-.1.8l-.7.7c-.1.2-.2.5-.1.8Z" fill="currentColor"/></svg>
+        WhatsApp par Book Karein
+      </a>
+      <a class="btn btn-ghost" href="#services">Services Dekhein</a>
+    </div>
+    <div class="chips reveal d3">
+      <span class="chip">💄 Bridal Makeup</span>
+      <span class="chip">✨ Party &amp; Engagement</span>
+      <span class="chip">🎓 Makeup Academy</span>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#about" aria-label="Scroll down"><span></span></a>
+</section>
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    <span> &nbsp;✦&nbsp; BRIDAL MAKEUP &nbsp;✦&nbsp; PARTY LOOK &nbsp;✦&nbsp; HAIR STYLING &nbsp;✦&nbsp; SKIN CARE &nbsp;✦&nbsp; NAIL ART &nbsp;✦&nbsp; MAKEUP ACADEMY &nbsp;✦&nbsp; CHHATTISGARH &nbsp;✦&nbsp; BOOK ON WHATSAPP &nbsp;✦&nbsp; BRIDAL MAKEUP &nbsp;✦&nbsp; PARTY LOOK &nbsp;✦&nbsp; HAIR STYLING &nbsp;✦&nbsp; SKIN CARE &nbsp;✦&nbsp; NAIL ART &nbsp;✦&nbsp; MAKEUP ACADEMY &nbsp;✦&nbsp; CHHATTISGARH &nbsp;✦&nbsp; BOOK ON WHATSAPP </span>
+  </div>
+</div>
+
+<div class="wrap stats-band">
+  <div class="stats reveal">
+    <div class="stat"><div class="snum">100<b>+</b></div><div class="slabel">Happy Brides<br>&amp; Clients</div></div>
+    <div class="stat"><div class="snum">Pro</div><div class="slabel">Bridal<br>Makeup</div></div>
+    <div class="stat"><div class="snum">1:1</div><div class="slabel">Personal<br>Attention</div></div>
+    <div class="stat"><div class="snum">🎓</div><div class="slabel">Makeup<br>Academy</div></div>
+  </div>
+</div>
+<section class="about" id="about">
+  <div class="wrap about-grid">
+    <div class="about-img reveal">
+      <img src="./photos/bridal-3.jpg" alt="Elegant Indian bride makeup by Tinee Makeover" loading="lazy">
+      <div class="about-badge">
+        <div class="big">Tinee</div>
+        <span>Makeover &bull; Academy</span>
+      </div>
+    </div>
+    <div class="reveal d1">
+      <p class="eyebrow">Hamari Kahani</p>
+      <h2>Beauty with<br><em style="font-style:italic;color:#9a5a5a;font-weight:500">a personal touch.</em></h2>
+      <p class="sec-lead" style="margin-bottom:0">Tinee Makeover Salon &amp; Academy me hum sirf makeup nahi karte — hum aapke special din ko yaadgaar banate hain. Har bride, har client alag hoti hai, isliye har look bhi personally customize hota hai.</p>
+      <ul class="ticks">
+        <li>Bridal, engagement aur party makeup — aapke face aur outfit ke hisaab se</li>
+        <li>Premium products aur hygienic, comfortable setup</li>
+        <li>Hair styling, draping aur complete bridal prep</li>
+        <li>Makeup Academy — beginners se professional tak training</li>
+      </ul>
+      <div class="sig">Tinee Makeover</div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <p class="eyebrow reveal">Hamari Services</p>
+    <h2 class="reveal">Jo aapko<br>chahiye, sab yahan.</h2>
+    <p class="sec-lead reveal">Shaadi ho, party ho ya roz ka glow — Tinee Makeover me har occasion ke liye perfect look milta hai.</p>
+    <div class="svc-grid">
+      <div class="svc reveal">
+        <span class="svc-icon">👰</span>
+        <h3>Bridal Makeup</h3>
+        <p>HD / premium bridal look jo camera aur real life dono me flawless lage. Draping, hair aur jewellery setting ke saath complete bridal package.</p>
+        <span class="tag">Sabse popular</span>
+      </div>
+      <div class="svc reveal d1">
+        <span class="svc-icon">✨</span>
+        <h3>Party &amp; Engagement</h3>
+        <p>Engagement, reception, haldi, sangeet ya kisi bhi function ke liye soft glam se bold look — aapke style ke hisaab se.</p>
+        <span class="tag">Har occasion</span>
+      </div>
+      <div class="svc reveal d2">
+        <span class="svc-icon">💇‍♀️</span>
+        <h3>Hair &amp; Styling</h3>
+        <p>Bridal bun, curls, waves, hair spa aur styling. Aapke outfit aur look ke saath perfect match.</p>
+        <span class="tag">Complete look</span>
+      </div>
+      <div class="svc reveal">
+        <span class="svc-icon">🌸</span>
+        <h3>Skin &amp; Facial</h3>
+        <p>Pre-bridal skin care, cleanup, facial aur glow treatments — taaki makeup se pehle skin ready ho.</p>
+        <span class="tag">Pre-bridal</span>
+      </div>
+      <div class="svc reveal d1">
+        <span class="svc-icon">💅</span>
+        <h3>Nails &amp; Beauty</h3>
+        <p>Nail art, manicure, pedicure aur finishing touches jo aapke poore look ko complete karein.</p>
+        <span class="tag">Finishing touch</span>
+      </div>
+      <div class="svc reveal d2">
+        <span class="svc-icon">🎓</span>
+        <h3>Makeup Academy</h3>
+        <p>Professional makeup seekhna chahti hain? Basic se advanced tak hands-on training with practical practice.</p>
+        <span class="tag">Courses available</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="feature" id="bridal">
+  <div class="feature-grid">
+    <div class="feature-media reveal">
+      <img src="./photos/bridal-1.jpg" alt="Indian bridal makeup close-up by Tinee Makeover" loading="lazy">
+    </div>
+    <div class="feature-copy reveal d1">
+      <p class="eyebrow">Bridal Special</p>
+      <h2>The day you<br><em>never forget.</em></h2>
+      <p>Aapki shaadi ka din ek hi baar aata hai — aur us din aapko sabse khoobsurat lagna hai. Tinee Makeover ka bridal package aapko ek calm, pampered experience deta hai, jisme har detail ka dhyaan rakha jata hai.</p>
+      <div class="price-list">
+        <div class="pl-row"><span>Bridal Makeup (HD / Premium)</span><span>Enquire karein</span></div>
+        <div class="pl-row"><span>Engagement / Reception Look</span><span>Enquire karein</span></div>
+        <div class="pl-row"><span>Party / Guest Makeup</span><span>Enquire karein</span></div>
+        <div class="pl-row"><span>Pre-Bridal Package</span><span>Enquire karein</span></div>
+      </div>
+      <p class="pl-note">* Final price skin type, look aur location ke hisaab se decide hota hai. WhatsApp par details bhejein — exact quote mil jayega.</p>
+      <div style="margin-top:26px">
+        <a class="btn btn-gold" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20bridal%20package%20ka%20rate%20aur%20availability%20puchni%20hai." target="_blank" rel="noopener">Bridal Rate Poochhein</a>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="gallery" id="gallery">
+  <div class="wrap">
+    <p class="eyebrow reveal">Our Work</p>
+    <h2 class="reveal">Looks that<br>speak.</h2>
+    <p class="sec-lead reveal">Har face ek canvas hai — aur har look ek nayi kahani. Yahan hamare kuch favourite bridal aur party looks dekhein.</p>
+    <div class="gal-grid">
+      <div class="g-item wide reveal">
+        <img src="./photos/bridal-2.jpg" alt="Bridal makeup look by Tinee Makeover" loading="lazy">
+        <span class="g-cap">Bridal Glam</span>
+      </div>
+      <div class="g-item wide reveal d1">
+        <img src="./photos/makeup-process-2.jpg" alt="Bride getting makeup done" loading="lazy">
+        <span class="g-cap">Getting Ready</span>
+      </div>
+      <div class="g-item reveal">
+        <img src="./photos/portrait.jpg" alt="Traditional bridal portrait" loading="lazy">
+        <span class="g-cap">Traditional</span>
+      </div>
+      <div class="g-item reveal d1">
+        <img src="./photos/salon-bride.jpg" alt="Bride in salon" loading="lazy">
+        <span class="g-cap">Salon Bride</span>
+      </div>
+      <div class="g-item reveal">
+        <img src="./photos/portrait-2.jpg" alt="Soft bridal makeup look" loading="lazy">
+        <span class="g-cap">Soft Glam</span>
+      </div>
+      <div class="g-item reveal d1">
+        <img src="./photos/makeup-process.jpg" alt="Makeup process close-up" loading="lazy">
+        <span class="g-cap">The Process</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="academy" id="academy">
+  <div class="wrap academy-grid">
+    <div class="academy-media reveal">
+      <img src="./photos/before-wedding.jpg" alt="Makeup artist working on bride" loading="lazy">
+      <img src="./photos/bridal-3.jpg" alt="Professional bridal makeup result" loading="lazy">
+    </div>
+    <div class="reveal d1">
+      <p class="eyebrow">Tinee Academy</p>
+      <h2>Seekho.<br>Practice karo.<br><em style="font-style:italic;color:#9a5a5a;font-weight:500">Pro bano.</em></h2>
+      <p class="sec-lead" style="margin-bottom:0">Makeup artist banna chahti ho? Tinee Makeover Academy me practical training milti hai — sirf theory nahi, real hands-on practice.</p>
+      <div class="course-list">
+        <div class="course">
+          <div class="course-num">01</div>
+          <div>
+            <h3>Basic to Advanced Makeup</h3>
+            <p>Skin prep, base, eyes, contouring, lips — foundation se lekar full glam tak.</p>
+          </div>
+        </div>
+        <div class="course">
+          <div class="course-num">02</div>
+          <div>
+            <h3>Bridal Makeup Course</h3>
+            <p>HD bridal, draping, hairstyle basics aur client handling — shaadi season ready.</p>
+          </div>
+        </div>
+        <div class="course">
+          <div class="course-num">03</div>
+          <div>
+            <h3>Hairstyling &amp; Draping</h3>
+            <p>Bridal bun, open hair, curls aur saree/dupatta draping ke practical techniques.</p>
+          </div>
+        </div>
+      </div>
+      <div class="academy-cta">
+        <p><strong>Course fees aur batch details</strong> WhatsApp par milegi. Seat limited hoti hain — pehle pooch lein.</p>
+        <a class="btn btn-gold" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20makeup%20academy%20course%20ke%20baare%20me%20jaankari%20chahiye." target="_blank" rel="noopener">Course Details Lein</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why">
+  <div class="wrap">
+    <p class="eyebrow reveal">Kyun Tinee Makeover</p>
+    <h2 class="reveal">Chhota sa farq,<br>bada sa glow.</h2>
+    <div class="why-grid">
+      <div class="why-card reveal">
+        <span class="wicon">🤍</span>
+        <h3>Personal Care</h3>
+        <p>Har client ko time aur attention milta hai. Jaldi-jaldi nahi, araam se perfect look.</p>
+      </div>
+      <div class="why-card reveal d1">
+        <span class="wicon">💎</span>
+        <h3>Premium Products</h3>
+        <p>Skin-friendly, quality products — taaki look sundar bhi lage aur safe bhi rahe.</p>
+      </div>
+      <div class="why-card reveal d2">
+        <span class="wicon">📸</span>
+        <h3>Camera-Ready</h3>
+        <p>Makeup jo real me bhi khubsurat lage aur photos/videos me bhi flawless dikhe.</p>
+      </div>
+      <div class="why-card reveal d3">
+        <span class="wicon">📍</span>
+        <h3>Chhattisgarh</h3>
+        <p>Local, trusted aur easy to reach. Appointment WhatsApp par turant book karein.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="reviews" id="reviews">
+  <div class="wrap">
+    <p class="eyebrow reveal">Client Love</p>
+    <h2 class="reveal">Dil se,<br>khoobsurat.</h2>
+    <div class="rev-grid">
+      <div class="rev reveal">
+        <div class="stars">★★★★★</div>
+        <p>"Meri shaadi ka makeup bilkul perfect tha. Natural bhi laga aur photos me bahut sundar aaya. Thank you Tinee!"</p>
+        <div class="who">— Bridal Client</div>
+      </div>
+      <div class="rev reveal d1">
+        <div class="stars">★★★★★</div>
+        <p>"Party makeup ke liye gayi thi, look itna achha bana ki sab pooch rahe the kahan se karwaya. Bahut pyara kaam."</p>
+        <div class="who">— Party Makeup Client</div>
+      </div>
+      <div class="rev reveal d2">
+        <div class="stars">★★★★★</div>
+        <p>"Academy me seekha — practical training mili, confidence bhi aaya. Beginners ke liye bahut achha hai."</p>
+        <div class="who">— Academy Student</div>
+      </div>
+    </div>
+    <p style="margin-top:18px;font-size:12px;color:rgba(255,255,255,.45)">* Sample reviews — asli client reviews baad me add kiye ja sakte hain.</p>
+  </div>
+</section>
+
+<section class="booking" id="book">
+  <div class="wrap">
+    <p class="eyebrow reveal">Appointment</p>
+    <h2 class="reveal">Apna date<br>book karein.</h2>
+    <p class="sec-lead reveal">Neeche details bharo — WhatsApp par seedha message chala jayega. Hum confirm kar denge.</p>
+    <div class="book-card reveal">
+      <div class="form-grid">
+        <div class="field">
+          <label for="name">Aapka Naam</label>
+          <input id="name" type="text" placeholder="Jaise: Priya Sharma" autocomplete="name">
+        </div>
+        <div class="field">
+          <label for="phone">Mobile Number</label>
+          <input id="phone" type="tel" placeholder="Aapka number" autocomplete="tel" inputmode="tel">
+        </div>
+        <div class="field">
+          <label for="service">Service</label>
+          <select id="service">
+            <option>Bridal Makeup</option>
+            <option>Engagement / Reception Makeup</option>
+            <option>Party Makeup</option>
+            <option>Pre-Bridal Package</option>
+            <option>Hair / Skin / Nails</option>
+            <option>Makeup Academy Course</option>
+            <option>Other</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="date">Preferred Date</label>
+          <input id="date" type="date">
+        </div>
+        <div class="field full">
+          <label for="msg">Kuch aur batana ho (optional)</label>
+          <textarea id="msg" placeholder="Jaise: morning slot chahiye, venue par aana hai, etc."></textarea>
+        </div>
+      </div>
+      <div style="margin-top:20px;display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+        <button class="btn btn-gold" id="bookBtn" type="button">WhatsApp par Booking Bhejein</button>
+        <a class="btn btn-ghost" style="color:var(--ink);border-color:rgba(42,20,24,.2);background:transparent" href="tel:+916263234158">Call: 62632 34158</a>
+      </div>
+      <p class="form-note">Ye form aapka WhatsApp kholega — message aap khud send karenge. Hum koi data store nahi karte.</p>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <p class="eyebrow reveal">Contact</p>
+    <h2 class="reveal">Milte hain<br>aapke special day par.</h2>
+    <div class="contact-grid">
+      <div class="c-card reveal">
+        <div class="label">Salon &amp; Academy</div>
+        <h3>Tinee Makeover</h3>
+        <p>Chhattisgarh, India</p>
+        <p style="margin-top:10px"><strong style="color:var(--ink)">Phone / WhatsApp:</strong><br><a href="tel:+916263234158">+91 62632 34158</a></p>
+        <a class="wa-link" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20appointment%20book%20karna%20hai." target="_blank" rel="noopener">
+          <span>WhatsApp par message karein &rarr;</span>
+        </a>
+        <div style="margin-top:22px;padding-top:18px;border-top:1px solid var(--line)">
+          <div class="label">Timing</div>
+          <p>Appointment basis par available.<br>Booking ke liye WhatsApp karein.</p>
+        </div>
+      </div>
+      <div class="map-wrap reveal d1">
+        <iframe title="Tinee Makeover location - Chhattisgarh" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Tinee+Makeover+Salon+Chhattisgarh&output=embed"></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="f-brand">Tinee Makeover</div>
+  <div class="f-tag">Salon &amp; Academy &bull; Chhattisgarh</div>
+  <div class="f-links">
+    <a href="#about">About</a>
+    <a href="#services">Services</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#academy">Academy</a>
+    <a href="#book">Book Appointment</a>
+  </div>
+  <div class="f-copy">
+    &copy; 2026 Tinee Makeover Salon &amp; Academy. Demo website concept for presentation.<br>
+    <span style="opacity:.7">Demo crafted by ApnaWebsiteWala.</span>
+  </div>
+</footer>
+
+<div class="sticky">
+  <a class="s-call" href="tel:+916263234158">📞 Call</a>
+  <a class="s-wa" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20appointment%20book%20karna%20hai." target="_blank" rel="noopener">WhatsApp Book</a>
+</div>
+<script>
+  // progress + topbar
+  const bar = document.getElementById('progress');
+  const topbar = document.getElementById('topbar');
+  function onScroll(){
+    const h = document.documentElement;
+    const sc = h.scrollTop / (h.scrollHeight - h.clientHeight || 1);
+    bar.style.transform = 'scaleX(' + sc + ')';
+    topbar.classList.toggle('solid', h.scrollTop > 40);
+  }
+  window.addEventListener('scroll', onScroll, {passive:true});
+  onScroll();
+
+  // reveal
+  const io = new IntersectionObserver((entries)=>{
+    entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
+  }, {threshold:0.12});
+  document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // booking -> WhatsApp
+  document.getElementById('bookBtn').addEventListener('click', function(){
+    const name = document.getElementById('name').value.trim();
+    const phone = document.getElementById('phone').value.trim();
+    const service = document.getElementById('service').value;
+    const date = document.getElementById('date').value;
+    const msg = document.getElementById('msg').value.trim();
+    if(!name || !phone){
+      alert('Kripya apna naam aur mobile number bharein.');
+      return;
+    }
+    let text = "Namaste Tinee Makeover, mujhe appointment book karna hai.\n\n";
+    text += "Naam: " + name + "\n";
+    text += "Mobile: " + phone + "\n";
+    text += "Service: " + service + "\n";
+    if(date) text += "Preferred Date: " + date + "\n";
+    if(msg) text += "Message: " + msg + "\n";
+    const url = "https://wa.me/916263234158?text=" + encodeURIComponent(text);
+    window.open(url, '_blank');
+  });
+</script>
+</body>
+</html>
