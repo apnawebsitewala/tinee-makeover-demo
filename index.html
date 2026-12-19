@@ -133,6 +133,37 @@
   .pl-row{display:flex;justify-content:space-between;gap:16px;padding:16px 0;border-bottom:1px solid rgba(216,176,138,.2);font-size:15px}
   .pl-row span:last-child{color:var(--gold2);font-weight:600;white-space:nowrap}
   .pl-note{margin-top:14px;font-size:12px;color:rgba(255,255,255,.5);line-height:1.7}
+  /* runway */
+  .runway{background:#1a0d10;color:#fff;padding:64px 0;overflow:hidden;position:relative}
+  .runway .eyebrow{color:var(--gold)}
+  .runway .eyebrow::after{background:linear-gradient(90deg,rgba(216,176,138,.35),transparent)}
+  .runway h2{color:#fff}
+  .runway h2 em{font-style:italic;color:#f0d9c8;font-weight:500}
+  .runway .sec-lead{color:rgba(255,255,255,.72)}
+  .runway-top{display:flex;justify-content:space-between;align-items:flex-end;gap:16px;margin-bottom:10px}
+  .runway-hint{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.5);display:none}
+  .runway-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:8px 20px 18px;margin:0 -20px;scroll-padding:20px}
+  .runway-track::-webkit-scrollbar{height:6px}
+  .runway-track::-webkit-scrollbar-thumb{background:rgba(216,176,138,.35);border-radius:999px}
+  .look{flex:0 0 78%;max-width:340px;scroll-snap-align:start;position:relative;border-radius:180px 180px 14px 14px;overflow:hidden;background:#2a1418;border:1px solid rgba(216,176,138,.18);box-shadow:0 20px 50px rgba(0,0,0,.28);transform:translateY(0);transition:transform .4s ease}
+  .look:hover{transform:translateY(-6px)}
+  .look-media{aspect-ratio:3/4;overflow:hidden;position:relative}
+  .look-media img{width:100%;height:100%;object-fit:cover;filter:saturate(.82) brightness(.92);transition:transform 1s ease,filter .6s ease}
+  .look:hover .look-media img{transform:scale(1.04);filter:saturate(.95) brightness(.96)}
+  .look-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(26,13,16,.15) 65%,rgba(26,13,16,.88) 100%)}
+  .look-num{position:absolute;top:16px;left:16px;z-index:2;font-family:var(--head);font-size:14px;color:var(--gold);letter-spacing:.12em}
+  .look-body{position:absolute;left:0;right:0;bottom:0;padding:22px 18px;z-index:2}
+  .look-tag{font-size:9px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--gold);margin-bottom:8px;display:block}
+  .look h3{font-size:32px;color:#fff;margin-bottom:6px;line-height:1}
+  .look p{font-size:13px;color:rgba(255,255,255,.72);line-height:1.7;margin-bottom:14px}
+  .look-book{display:inline-flex;align-items:center;gap:8px;font-size:11px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:#fff;text-decoration:none;border-bottom:1px solid rgba(216,176,138,.6);padding-bottom:4px}
+  .runway-note{margin-top:16px;font-size:12px;color:rgba(255,255,255,.42);padding:0 2px}
+  @media (min-width:760px){
+    .runway-hint{display:block}
+    .look{flex-basis:32%}
+    .runway-track{margin:0;padding-left:2px;padding-right:2px}
+  }
+
   /* gallery */
   .gallery{background:var(--paper2)}
   .gal-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -389,6 +420,70 @@
     </div>
   </div>
 </section>
+<section class="runway" id="looks">
+  <div class="wrap">
+    <div class="runway-top">
+      <div>
+        <p class="eyebrow reveal">Signature Looks</p>
+        <h2 class="reveal">The Bridal<br><em>Runway.</em></h2>
+      </div>
+      <div class="runway-hint reveal">Swipe / Scroll &rarr;</div>
+    </div>
+    <p class="sec-lead reveal">Har look ek mood hai — royal bridal se soft glam tak. Apna favourite choose karo, baaki hum sambhal lenge.</p>
+  </div>
+  <div class="runway-track">
+    <article class="look reveal">
+      <div class="look-media">
+        <img src="./photos/hero.jpg" alt="Royal bridal makeup look" loading="lazy">
+        <span class="look-num">01</span>
+      </div>
+      <div class="look-body">
+        <span class="look-tag">Bridal Signature</span>
+        <h3>Royal Bride</h3>
+        <p>Rich eyes, flawless base aur traditional glow — shaadi ke din ke liye perfect.</p>
+        <a class="look-book" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20Royal%20Bride%20look%20book%20karna%20hai." target="_blank" rel="noopener">Is look ko book karein &rarr;</a>
+      </div>
+    </article>
+    <article class="look reveal d1">
+      <div class="look-media">
+        <img src="./photos/portrait.jpg" alt="Traditional bridal makeup look" loading="lazy">
+        <span class="look-num">02</span>
+      </div>
+      <div class="look-body">
+        <span class="look-tag">Traditional</span>
+        <h3>Classic Dulhan</h3>
+        <p>Laal/chandan tones, elegant jewellery match aur timeless bridal beauty.</p>
+        <a class="look-book" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20Classic%20Dulhan%20look%20book%20karna%20hai." target="_blank" rel="noopener">Is look ko book karein &rarr;</a>
+      </div>
+    </article>
+    <article class="look reveal d2">
+      <div class="look-media">
+        <img src="./photos/portrait-2.jpg" alt="Soft glam makeup look" loading="lazy">
+        <span class="look-num">03</span>
+      </div>
+      <div class="look-body">
+        <span class="look-tag">Soft Glam</span>
+        <h3>Soft Glow</h3>
+        <p>Natural, dewy aur camera-ready — engagement ya reception ke liye sundar choice.</p>
+        <a class="look-book" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20Soft%20Glow%20look%20book%20karna%20hai." target="_blank" rel="noopener">Is look ko book karein &rarr;</a>
+      </div>
+    </article>
+    <article class="look reveal d1">
+      <div class="look-media">
+        <img src="./photos/bridal-2.jpg" alt="Party and reception makeup look" loading="lazy">
+        <span class="look-num">04</span>
+      </div>
+      <div class="look-body">
+        <span class="look-tag">Reception / Party</span>
+        <h3>Glam Night</h3>
+        <p>Bold eyes, clean contour aur party-perfect finish — sabki nazar aap par.</p>
+        <a class="look-book" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20Glam%20Night%20look%20book%20karna%20hai." target="_blank" rel="noopener">Is look ko book karein &rarr;</a>
+      </div>
+    </article>
+  </div>
+  <div class="wrap"><p class="runway-note">* Demo looks — asli photos aapke kaam ki laga denge.</p></div>
+</section>
+
 <section class="gallery" id="gallery">
   <div class="wrap">
     <p class="eyebrow reveal">Our Work</p>
@@ -593,6 +688,7 @@
   <div class="f-links">
     <a href="#about">About</a>
     <a href="#services">Services</a>
+    <a href="#looks">Looks</a>
     <a href="#gallery">Gallery</a>
     <a href="#academy">Academy</a>
     <a href="#book">Book Appointment</a>
