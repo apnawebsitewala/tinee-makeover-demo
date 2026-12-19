@@ -164,6 +164,40 @@
     .runway-track{margin:0;padding-left:2px;padding-right:2px}
   }
 
+
+  /* runway */
+  .runway{background:#1a0d10;color:#fff;padding:64px 0;overflow:hidden}
+  .runway .eyebrow{color:var(--gold)}
+  .runway .eyebrow::after{background:linear-gradient(90deg,rgba(216,176,138,.35),transparent)}
+  .runway h2{color:#fff}
+  .runway h2 em{color:var(--gold2);font-style:italic;font-weight:500}
+  .runway .sec-lead{color:rgba(255,255,255,.72)}
+  .runway-top{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:10px}
+  .runway-hint{font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:rgba(255,255,255,.45);display:none}
+  .runway-track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;padding:8px 20px 18px;margin:0 -20px;scroll-padding:20px}
+  .runway-track::-webkit-scrollbar{height:4px}
+  .runway-track::-webkit-scrollbar-thumb{background:rgba(216,176,138,.35);border-radius:4px}
+  .look{flex:0 0 82%;max-width:360px;scroll-snap-align:start;position:relative;border-radius:8px;overflow:hidden;background:#2a1418;border:1px solid rgba(216,176,138,.14)}
+  .look-media{aspect-ratio:3/4;overflow:hidden;position:relative}
+  .look-media img{width:100%;height:100%;object-fit:cover;filter:saturate(.82) brightness(.92);transition:transform 1s ease,filter .6s ease}
+  .look:hover .look-media img{transform:scale(1.03);filter:saturate(.95) brightness(.96)}
+  .look-media::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(26,13,16,.25) 65%,rgba(26,13,16,.88) 100%)}
+  .look-num{position:absolute;top:14px;left:14px;z-index:2;font-family:var(--head);font-size:14px;color:var(--gold);letter-spacing:.1em}
+  .look-tag{position:absolute;top:14px;right:14px;z-index:2;font-size:9px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:#fff;background:rgba(42,20,24,.45);border:1px solid rgba(255,255,255,.18);padding:7px 10px;border-radius:999px;backdrop-filter:blur(6px)}
+  .look-body{position:absolute;left:0;right:0;bottom:0;padding:22px 18px;z-index:2}
+  .look-kicker{font-size:10px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}
+  .look h3{font-size:34px;color:#fff;margin-bottom:6px;line-height:1}
+  .look p{font-size:13px;color:rgba(255,255,255,.74);line-height:1.7;margin-bottom:14px;max-width:280px}
+  .look-book{display:inline-flex;align-items:center;gap:8px;color:#f0dcc8;text-decoration:none;font-size:12px;font-weight:700;letter-spacing:.06em;border-bottom:1px solid rgba(240,220,200,.35);padding-bottom:4px}
+  .runway-bar{display:flex;gap:8px;margin-top:8px;padding:0 20px}
+  .runway-bar span{height:2px;flex:1;background:rgba(255,255,255,.12);border-radius:2px;overflow:hidden}
+  .runway-bar span i{display:block;height:100%;width:0;background:var(--gold);transition:width .4s ease}
+  @media(min-width:760px){
+    .runway-hint{display:block}
+    .look{flex-basis:32%}
+    .runway-track{padding-left:0;padding-right:0;margin:0}
+    .runway-bar{padding:0}
+  }
   /* gallery */
   .gallery{background:var(--paper2)}
   .gal-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -484,6 +518,87 @@
   <div class="wrap"><p class="runway-note">* Demo looks — asli photos aapke kaam ki laga denge.</p></div>
 </section>
 
+
+<section class="runway" id="runway">
+  <div class="wrap">
+    <div class="runway-top">
+      <div>
+        <p class="eyebrow reveal">The Bridal Runway</p>
+        <h2 class="reveal">Choose your<br><em>signature look.</em></h2>
+      </div>
+      <div class="runway-hint reveal">Swipe &rarr;</div>
+    </div>
+    <p class="sec-lead reveal">Har occasion ka apna look. Jo pasand aaye, us par tap karo aur seedha WhatsApp par book karo.</p>
+    <div class="runway-track" id="runwayTrack">
+      <article class="look reveal">
+        <div class="look-media">
+          <img src="./photos/bridal-1.jpg" alt="Royal Bridal makeup look" loading="lazy">
+          <span class="look-num">01</span>
+          <span class="look-tag">Most Loved</span>
+          <div class="look-body">
+            <p class="look-kicker">Shaadi Special</p>
+            <h3>Royal Bridal</h3>
+            <p>HD bridal makeup, flawless base, bold eyes aur perfect finishing — aapke sabse bade din ke liye.</p>
+            <a class="look-book" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20Royal%20Bridal%20look%20book%20karna%20hai." target="_blank" rel="noopener">Book this look &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="look reveal d1">
+        <div class="look-media">
+          <img src="./photos/bridal-2.jpg" alt="Reception glam makeup look" loading="lazy">
+          <span class="look-num">02</span>
+          <span class="look-tag">Glam</span>
+          <div class="look-body">
+            <p class="look-kicker">Reception / Engagement</p>
+            <h3>Evening Glam</h3>
+            <p>Camera-ready glow, soft contour aur elegant eyes — reception aur engagement ke liye perfect.</p>
+            <a class="look-book" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20Evening%20Glam%20look%20book%20karna%20hai." target="_blank" rel="noopener">Book this look &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="look reveal d2">
+        <div class="look-media">
+          <img src="./photos/portrait.jpg" alt="Soft glam makeup look" loading="lazy">
+          <span class="look-num">03</span>
+          <span class="look-tag">Soft</span>
+          <div class="look-body">
+            <p class="look-kicker">Party / Function</p>
+            <h3>Soft Glam</h3>
+            <p>Natural, fresh aur glowing — party, family function ya special dinner ke liye sundar sa look.</p>
+            <a class="look-book" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20Soft%20Glam%20look%20book%20karna%20hai." target="_blank" rel="noopener">Book this look &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="look reveal">
+        <div class="look-media">
+          <img src="./photos/salon-bride.jpg" alt="Traditional bridal look" loading="lazy">
+          <span class="look-num">04</span>
+          <span class="look-tag">Traditional</span>
+          <div class="look-body">
+            <p class="look-kicker">Haldi / Mehendi</p>
+            <h3>Traditional Glow</h3>
+            <p>Haldi, mehendi aur traditional rasmon ke liye light, fresh aur photo-ready makeup.</p>
+            <a class="look-book" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20Traditional%20Glow%20look%20book%20karna%20hai." target="_blank" rel="noopener">Book this look &rarr;</a>
+          </div>
+        </div>
+      </article>
+      <article class="look reveal d1">
+        <div class="look-media">
+          <img src="./photos/portrait-2.jpg" alt="Signature makeover look" loading="lazy">
+          <span class="look-num">05</span>
+          <span class="look-tag">Signature</span>
+          <div class="look-body">
+            <p class="look-kicker">Your Custom Look</p>
+            <h3>Signature Makeover</h3>
+            <p>Aapka outfit, aapki pasand, aapka event — uske hisaab se ekdum custom look tayar.</p>
+            <a class="look-book" href="https://wa.me/916263234158?text=Namaste%20Tinee%20Makeover%2C%20mujhe%20apna%20custom%20Signature%20Makeover%20look%20book%20karna%20hai." target="_blank" rel="noopener">Book this look &rarr;</a>
+          </div>
+        </div>
+      </article>
+    </div>
+    <div class="runway-bar" id="runwayBar" aria-hidden="true"><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span><span><i></i></span></div>
+  </div>
+</section>
 <section class="gallery" id="gallery">
   <div class="wrap">
     <p class="eyebrow reveal">Our Work</p>
@@ -721,6 +836,21 @@
     entries.forEach(e=>{ if(e.isIntersecting){ e.target.classList.add('show'); io.unobserve(e.target); } });
   }, {threshold:0.12});
   document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+  // runway progress bar
+  (function(){
+    const track = document.getElementById('runwayTrack');
+    const bars = document.querySelectorAll('#runwayBar span i');
+    if(!track || !bars.length) return;
+    function upd(){
+      const max = track.scrollWidth - track.clientWidth;
+      const p = max > 0 ? track.scrollLeft / max : 0;
+      const idx = Math.min(bars.length-1, Math.round(p * (bars.length-1)));
+      bars.forEach((b,i)=>{ b.style.width = i <= idx ? '100%' : '0%'; });
+    }
+    track.addEventListener('scroll', upd, {passive:true});
+    upd();
+  })();
 
   // booking -> WhatsApp
   document.getElementById('bookBtn').addEventListener('click', function(){
